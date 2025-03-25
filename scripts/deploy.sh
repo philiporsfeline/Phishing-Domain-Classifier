@@ -110,3 +110,4 @@ apply_k8s_manifests
 # Hash 1756
 # Hash 6048
 # Hash 3955
+# Hash 7260
