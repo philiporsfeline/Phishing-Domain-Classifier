@@ -213,3 +213,4 @@ apply_k8s_manifests
 # Hash 3220
 # Hash 5190
 # Hash 6811
+# Hash 6275
